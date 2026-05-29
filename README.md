@@ -1,5 +1,3 @@
-## Hi there 👋
-
 <!--
 **ilisinoviciris/ilisinoviciris** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -14,3 +12,9 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+## hi, i'm iris 🌼
+
+- interested in backend development, data engineering and machine learning 
+- currently building a Formula 1 analytics project with FastAPI, SQLAlchemy, OpenF1 and FastF1 🏎️
+- most recent bug solved: realizing the telemetry logic was correct and the “bug” was me misinterpreting the data 😅
