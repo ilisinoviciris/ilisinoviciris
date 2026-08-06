@@ -16,5 +16,5 @@ Here are some ideas to get you started:
 ## hi, i'm iris 🌼
 
 - interested in backend development, data engineering and machine learning 
-- currently building a Formula 1 analytics project with FastAPI, SQLAlchemy, OpenF1 and FastF1 🏎️
-- most recent bug solved: realizing the telemetry logic was correct and the “bug” was me misinterpreting the data 😅
+- currently building a Formula 1 Analytics Platform using Python, FastAPI, SQLAlchemy, OpenF1 and FastF1 🏎️
+- latest debugging lesson: sometimes the bug isn't in the code, it's in your understanding of the data. 😅
