@@ -17,4 +17,4 @@ Here are some ideas to get you started:
 
 - interested in backend development, data engineering and machine learning 
 - currently building a Formula 1 Analytics Platform using Python, FastAPI, SQLAlchemy, OpenF1 and FastF1 🏎️
-- latest debugging lesson: sometimes the bug isn't in the code, it's in your understanding of the data. 😅
+- latest debugging lesson: sometimes the bug isn't in the code, it's in your understanding of the data 😅
